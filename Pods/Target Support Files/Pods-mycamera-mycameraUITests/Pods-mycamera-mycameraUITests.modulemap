@@ -1,0 +1,6 @@
+framework module Pods_mycamera_mycameraUITests {
+  umbrella header "Pods-mycamera-mycameraUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

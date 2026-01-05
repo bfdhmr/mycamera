@@ -1,0 +1,729 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		37A0E6201CCFFC7A6594FD50 /* Pods_mycameraTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFA0A5447DAECD065945D7B5 /* Pods_mycameraTests.framework */; };
+		9ABF6EB687BF7A73CA6E3841 /* Pods_mycamera_mycameraUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A802DCA8A048F2A2346C22F8 /* Pods_mycamera_mycameraUITests.framework */; };
+		C5D31DA0A404380A8DC0514A /* Pods_mycamera.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2E6E80CF772A523130D770C /* Pods_mycamera.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9D916E0F2EFD3EC200180821 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9D916DF02EFD3EC100180821 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9D916DF72EFD3EC100180821;
+			remoteInfo = mycamera;
+		};
+		9D916E192EFD3EC200180821 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9D916DF02EFD3EC100180821 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9D916DF72EFD3EC100180821;
+			remoteInfo = mycamera;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		009353A8C7630735187721D1 /* Pods-mycameraTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mycameraTests.debug.xcconfig"; path = "Target Support Files/Pods-mycameraTests/Pods-mycameraTests.debug.xcconfig"; sourceTree = "<group>"; };
+		15EA22935C0180044E8F248A /* Pods-mycamera-mycameraUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mycamera-mycameraUITests.debug.xcconfig"; path = "Target Support Files/Pods-mycamera-mycameraUITests/Pods-mycamera-mycameraUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		2D5828B35D40D0043B89A458 /* Pods-mycamera.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mycamera.debug.xcconfig"; path = "Target Support Files/Pods-mycamera/Pods-mycamera.debug.xcconfig"; sourceTree = "<group>"; };
+		54CE4EB337CA4DAC2F63CF43 /* Pods-mycamera-mycameraUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mycamera-mycameraUITests.release.xcconfig"; path = "Target Support Files/Pods-mycamera-mycameraUITests/Pods-mycamera-mycameraUITests.release.xcconfig"; sourceTree = "<group>"; };
+		964D8DFF422C0B5C404A78DB /* Pods-mycameraTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mycameraTests.release.xcconfig"; path = "Target Support Files/Pods-mycameraTests/Pods-mycameraTests.release.xcconfig"; sourceTree = "<group>"; };
+		9D916DF82EFD3EC100180821 /* mycamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mycamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D916E0E2EFD3EC200180821 /* mycameraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = mycameraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D916E182EFD3EC200180821 /* mycameraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = mycameraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A802DCA8A048F2A2346C22F8 /* Pods_mycamera_mycameraUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_mycamera_mycameraUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFA0A5447DAECD065945D7B5 /* Pods_mycameraTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_mycameraTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2E6E80CF772A523130D770C /* Pods_mycamera.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_mycamera.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7CD0184B55FB46FD6941E15 /* Pods-mycamera.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-mycamera.release.xcconfig"; path = "Target Support Files/Pods-mycamera/Pods-mycamera.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9D916E202EFD3EC200180821 /* Exceptions for "mycamera" folder in "mycamera" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9D916DF72EFD3EC100180821 /* mycamera */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9D916DFA2EFD3EC100180821 /* mycamera */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9D916E202EFD3EC200180821 /* Exceptions for "mycamera" folder in "mycamera" target */,
+			);
+			path = mycamera;
+			sourceTree = "<group>";
+		};
+		9D916E112EFD3EC200180821 /* mycameraTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = mycameraTests;
+			sourceTree = "<group>";
+		};
+		9D916E1B2EFD3EC200180821 /* mycameraUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = mycameraUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9D916DF52EFD3EC100180821 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5D31DA0A404380A8DC0514A /* Pods_mycamera.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D916E0B2EFD3EC200180821 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37A0E6201CCFFC7A6594FD50 /* Pods_mycameraTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D916E152EFD3EC200180821 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ABF6EB687BF7A73CA6E3841 /* Pods_mycamera_mycameraUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3145FF4A24302E42699EBAB3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D2E6E80CF772A523130D770C /* Pods_mycamera.framework */,
+				A802DCA8A048F2A2346C22F8 /* Pods_mycamera_mycameraUITests.framework */,
+				CFA0A5447DAECD065945D7B5 /* Pods_mycameraTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9D916DEF2EFD3EC100180821 = {
+			isa = PBXGroup;
+			children = (
+				9D916DFA2EFD3EC100180821 /* mycamera */,
+				9D916E112EFD3EC200180821 /* mycameraTests */,
+				9D916E1B2EFD3EC200180821 /* mycameraUITests */,
+				9D916DF92EFD3EC100180821 /* Products */,
+				A394A77C2DCD98739326DD1A /* Pods */,
+				3145FF4A24302E42699EBAB3 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		9D916DF92EFD3EC100180821 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D916DF82EFD3EC100180821 /* mycamera.app */,
+				9D916E0E2EFD3EC200180821 /* mycameraTests.xctest */,
+				9D916E182EFD3EC200180821 /* mycameraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A394A77C2DCD98739326DD1A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2D5828B35D40D0043B89A458 /* Pods-mycamera.debug.xcconfig */,
+				F7CD0184B55FB46FD6941E15 /* Pods-mycamera.release.xcconfig */,
+				15EA22935C0180044E8F248A /* Pods-mycamera-mycameraUITests.debug.xcconfig */,
+				54CE4EB337CA4DAC2F63CF43 /* Pods-mycamera-mycameraUITests.release.xcconfig */,
+				009353A8C7630735187721D1 /* Pods-mycameraTests.debug.xcconfig */,
+				964D8DFF422C0B5C404A78DB /* Pods-mycameraTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9D916DF72EFD3EC100180821 /* mycamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D916E212EFD3EC200180821 /* Build configuration list for PBXNativeTarget "mycamera" */;
+			buildPhases = (
+				518C60710F9B3F1C76ED2440 /* [CP] Check Pods Manifest.lock */,
+				9D916DF42EFD3EC100180821 /* Sources */,
+				9D916DF52EFD3EC100180821 /* Frameworks */,
+				9D916DF62EFD3EC100180821 /* Resources */,
+				5CCB34F4C69F2D66609B9960 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9D916DFA2EFD3EC100180821 /* mycamera */,
+			);
+			name = mycamera;
+			productName = mycamera;
+			productReference = 9D916DF82EFD3EC100180821 /* mycamera.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9D916E0D2EFD3EC200180821 /* mycameraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D916E262EFD3EC200180821 /* Build configuration list for PBXNativeTarget "mycameraTests" */;
+			buildPhases = (
+				0F10B0927A89D00D86D1F87D /* [CP] Check Pods Manifest.lock */,
+				9D916E0A2EFD3EC200180821 /* Sources */,
+				9D916E0B2EFD3EC200180821 /* Frameworks */,
+				9D916E0C2EFD3EC200180821 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9D916E102EFD3EC200180821 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9D916E112EFD3EC200180821 /* mycameraTests */,
+			);
+			name = mycameraTests;
+			productName = mycameraTests;
+			productReference = 9D916E0E2EFD3EC200180821 /* mycameraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9D916E172EFD3EC200180821 /* mycameraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D916E292EFD3EC200180821 /* Build configuration list for PBXNativeTarget "mycameraUITests" */;
+			buildPhases = (
+				00EE34F16A494A4F1C1DD08E /* [CP] Check Pods Manifest.lock */,
+				9D916E142EFD3EC200180821 /* Sources */,
+				9D916E152EFD3EC200180821 /* Frameworks */,
+				9D916E162EFD3EC200180821 /* Resources */,
+				020E110F5B72C11CD768EB39 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9D916E1A2EFD3EC200180821 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9D916E1B2EFD3EC200180821 /* mycameraUITests */,
+			);
+			name = mycameraUITests;
+			productName = mycameraUITests;
+			productReference = 9D916E182EFD3EC200180821 /* mycameraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9D916DF02EFD3EC100180821 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					9D916DF72EFD3EC100180821 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					9D916E0D2EFD3EC200180821 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9D916DF72EFD3EC100180821;
+					};
+					9D916E172EFD3EC200180821 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9D916DF72EFD3EC100180821;
+					};
+				};
+			};
+			buildConfigurationList = 9D916DF32EFD3EC100180821 /* Build configuration list for PBXProject "mycamera" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9D916DEF2EFD3EC100180821;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9D916DF92EFD3EC100180821 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9D916DF72EFD3EC100180821 /* mycamera */,
+				9D916E0D2EFD3EC200180821 /* mycameraTests */,
+				9D916E172EFD3EC200180821 /* mycameraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9D916DF62EFD3EC100180821 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D916E0C2EFD3EC200180821 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D916E162EFD3EC200180821 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00EE34F16A494A4F1C1DD08E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-mycamera-mycameraUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		020E110F5B72C11CD768EB39 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-mycamera-mycameraUITests/Pods-mycamera-mycameraUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-mycamera-mycameraUITests/Pods-mycamera-mycameraUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-mycamera-mycameraUITests/Pods-mycamera-mycameraUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		0F10B0927A89D00D86D1F87D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-mycameraTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		518C60710F9B3F1C76ED2440 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-mycamera-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5CCB34F4C69F2D66609B9960 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-mycamera/Pods-mycamera-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-mycamera/Pods-mycamera-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-mycamera/Pods-mycamera-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9D916DF42EFD3EC100180821 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D916E0A2EFD3EC200180821 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D916E142EFD3EC200180821 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9D916E102EFD3EC200180821 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9D916DF72EFD3EC100180821 /* mycamera */;
+			targetProxy = 9D916E0F2EFD3EC200180821 /* PBXContainerItemProxy */;
+		};
+		9D916E1A2EFD3EC200180821 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9D916DF72EFD3EC100180821 /* mycamera */;
+			targetProxy = 9D916E192EFD3EC200180821 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9D916E222EFD3EC200180821 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2D5828B35D40D0043B89A458 /* Pods-mycamera.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = mycamera/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.mycamera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9D916E232EFD3EC200180821 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F7CD0184B55FB46FD6941E15 /* Pods-mycamera.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = mycamera/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.mycamera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9D916E242EFD3EC200180821 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9D916E252EFD3EC200180821 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9D916E272EFD3EC200180821 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 009353A8C7630735187721D1 /* Pods-mycameraTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.mycameraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mycamera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mycamera";
+			};
+			name = Debug;
+		};
+		9D916E282EFD3EC200180821 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 964D8DFF422C0B5C404A78DB /* Pods-mycameraTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.mycameraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mycamera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mycamera";
+			};
+			name = Release;
+		};
+		9D916E2A2EFD3EC200180821 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15EA22935C0180044E8F248A /* Pods-mycamera-mycameraUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.mycameraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = mycamera;
+			};
+			name = Debug;
+		};
+		9D916E2B2EFD3EC200180821 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 54CE4EB337CA4DAC2F63CF43 /* Pods-mycamera-mycameraUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.mycameraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = mycamera;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9D916DF32EFD3EC100180821 /* Build configuration list for PBXProject "mycamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D916E242EFD3EC200180821 /* Debug */,
+				9D916E252EFD3EC200180821 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9D916E212EFD3EC200180821 /* Build configuration list for PBXNativeTarget "mycamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D916E222EFD3EC200180821 /* Debug */,
+				9D916E232EFD3EC200180821 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9D916E262EFD3EC200180821 /* Build configuration list for PBXNativeTarget "mycameraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D916E272EFD3EC200180821 /* Debug */,
+				9D916E282EFD3EC200180821 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9D916E292EFD3EC200180821 /* Build configuration list for PBXNativeTarget "mycameraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D916E2A2EFD3EC200180821 /* Debug */,
+				9D916E2B2EFD3EC200180821 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9D916DF02EFD3EC100180821 /* Project object */;
+}
